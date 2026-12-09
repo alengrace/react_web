@@ -1,0 +1,7 @@
+node_modules/
+public/dist/
+coverage/
+webpack-stats.json
+.env
+*.log
+.DS_Store
